@@ -83,4 +83,4 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 # Future
 
-* Would like to make areas other than the core issue for people to form their own "branches" of The Lark.
+* Would like to make areas other than the core issue for people to form their own "branches" of The Lark. It would be really amazing if down the line people could essentially make their own committees and even their own issues.
