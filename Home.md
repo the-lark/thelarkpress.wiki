@@ -10,7 +10,9 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 * An Internet connection
 
-**Open to:** Public
+**Open to:** 
+
+* Public
 
 **Abilities:**
 
@@ -22,7 +24,9 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 * Must be granted Contributor status by an Editor
 
-**Open to:** Public
+**Open to:** 
+
+* Public, with access
 
 **Abilities:**
 
@@ -33,14 +37,18 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 **Prerequisites:**
 
-* Must be granted Contributor status by an Editor
+* Must be granted Author status by an Editor
 
-**Open to:** Public
+**Open to:**
+
+* Contributors
 
 **Abilities:**
 
 * Can subscribe to the publication
 * Can submit contributions to the publication
+* Advise the Editors on selections for inclusion in issues
+
 ## Editor
 
 # Contribution process
