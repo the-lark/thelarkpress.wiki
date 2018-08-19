@@ -66,3 +66,21 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 * Can select work directly for inclusion in issues
 
 # Contribution process
+
+1. A member of the Public creates a Subscriber account on thelark.press.
+
+1. The Subscriber asks for Contributor status by clicking a button.
+
+1. An Editor selects that Subscriber to be granted Contribution status.
+
+1. The now-Contributor submits their work for review.
+
+1. The Authors and Editors review submitted work.
+
+1. Authors may at this time suggest work to Editors.
+
+1. Editors make final decisions on work to include in a current issue.
+
+# Future
+
+* Would like to make areas other than the core issue for people to form their own "branches" of The Lark.
