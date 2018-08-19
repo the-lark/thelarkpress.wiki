@@ -26,7 +26,7 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 **Open to:** 
 
-* Public, with access
+* Subscribers
 
 **Abilities:**
 
