@@ -47,8 +47,22 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 * Can subscribe to the publication
 * Can submit contributions to the publication
-* Advise the Editors on selections for inclusion in issues
+* Can select work for the Editors to review for inclusion in issues
 
 ## Editor
+
+**Prerequisites:**
+
+* Must be granted Editor status by an Editor
+
+**Open to:**
+
+* No one else for now, Authors in the future
+
+**Abilities:**
+
+* Can subscribe to the publication
+* Can submit contributions to the publication
+* Can select work directly for inclusion in issues
 
 # Contribution process
