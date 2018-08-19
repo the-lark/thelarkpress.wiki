@@ -6,19 +6,41 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 ## Subscriber
 
+**Prerequisites:**
+
+* An Internet connection
+
 **Open to:** Public
+
 **Abilities:**
+
 * Can subscribe to the publication
 
 ## Contributor
 
+**Prerequisites:**
+
+* Must be granted Contributor status by an Editor
+
 **Open to:** Public
+
 **Abilities:**
+
 * Can subscribe to the publication
-* Can submit contributions to the 
+* Can submit contributions to the publication
 
 ## Author
 
+**Prerequisites:**
+
+* Must be granted Contributor status by an Editor
+
+**Open to:** Public
+
+**Abilities:**
+
+* Can subscribe to the publication
+* Can submit contributions to the publication
 ## Editor
 
 # Contribution process
