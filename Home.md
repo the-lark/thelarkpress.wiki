@@ -86,3 +86,9 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 # Future
 
 * Would like to make areas other than the core issue for people to form their own "branches" of The Lark. It would be really amazing if down the line people could essentially make their own committees and even their own issues.
+
+# Timeline
+
+* **September 14th 2018:** Launch of new submission platform!
+* **December 15th 2018:** Due date of submissions via new submission platform.
+* **January 1st 2019:** Volume 3, Issue 1 launch. 
