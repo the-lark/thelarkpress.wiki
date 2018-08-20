@@ -37,7 +37,7 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 **Prerequisites:**
 
-* Must be granted Author status by an Editor
+* Must be granted Guest Editor (author) status by an Editor
 
 **Open to:**
 
