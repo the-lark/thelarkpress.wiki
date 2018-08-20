@@ -81,6 +81,8 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 
 1. Editors make final decisions on work to include in a current issue.
 
+> :information_source: In order to become an Author or Editor, the Contributor must ask to be granted that status.
+
 # Future
 
 * Would like to make areas other than the core issue for people to form their own "branches" of The Lark. It would be really amazing if down the line people could essentially make their own committees and even their own issues.
