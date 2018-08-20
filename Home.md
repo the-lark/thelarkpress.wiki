@@ -33,7 +33,7 @@ This wiki is to be used as the organizing space for The Lark, specifically the n
 * Can subscribe to the publication
 * Can submit contributions to the publication
 
-## Author
+## Guest Editor (Author)
 
 **Prerequisites:**
 
